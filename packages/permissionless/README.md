@@ -102,6 +102,13 @@ const userOperationReceipt = await bundlerClient.getUserOperationReceipt({
 });
 ```
 
+To look up a successful receipt from this example, select Ethereum Sepolia
+in the explorer directory on [Chain.Love](https://eth.chain.love/toolbox/explorers).
+For a transaction search, use `userOperationReceipt.receipt.transactionHash`.
+The hash passed to `getUserOperationReceipt` identifies one User Operation.
+Several operations can share the same transaction, so check
+`userOperationReceipt.success` for the outcome of this particular operation.
+
 ## Contributors
 
 For a full explanation of permissionless.js, please visit our
